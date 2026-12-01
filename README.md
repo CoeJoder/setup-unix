@@ -284,3 +284,13 @@ sudo reboot
 
 ### IMPORTANT
 Ensure git and ssh configs are correct at this point.
+
+## NOTES
+Simple Python scripts are deployed using symlinks (which themselves are version controlled).
+
+Example:
+```bash
+# (source file path is resolved relative to the symlink location)
+# run this command in the project root, then deploy
+ln -s ../../scripts/pitch_shift.py ./.local/bin/pitch_shift
+```

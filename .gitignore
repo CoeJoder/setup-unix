@@ -45,6 +45,7 @@
 !.local/bin/
 .local/bin/*
 !.local/bin/n
+!.local/bin/pitch_shift
 
 !.n
 !.avn
@@ -68,6 +69,8 @@ scripts/*
 !scripts/deploy_setup_unix.sh
 !scripts/excludes.txt
 !scripts/for_each.sh
+!scripts/pitch_shift.py
+!scripts/test_pitch_shift.py
 
 !.ssh
 .ssh/*
