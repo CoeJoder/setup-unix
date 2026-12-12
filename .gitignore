@@ -46,6 +46,7 @@
 .local/bin/*
 !.local/bin/n
 !.local/bin/pitch_shift
+!.local/bin/codex-review
 
 !.n
 !.avn
@@ -71,6 +72,7 @@ scripts/*
 !scripts/for_each.sh
 !scripts/pitch_shift.py
 !scripts/test_pitch_shift.py
+!scripts/codex-review.sh
 
 !.ssh
 .ssh/*
