@@ -202,6 +202,9 @@ wget -O - https://raw.githubusercontent.com/laurent22/joplin/dev/Joplin_install_
 sudo gpasswd -a $USER lp
 sudo gpasswd -a $USER lpadmin
 
+# setup network printer
+nc -vz -w 3 192.168.40.137 631
+
 # create SSH client directories
 mkdir -p ~/.ssh/sockets
 # restore SSH keys from backup: ~/.ssh
@@ -249,7 +252,12 @@ nvim
 # restart neovim to see if transparency is working
 
 # install PyCharm
-# TODO
+# 1. download JetBrains Toolbox: https://www.jetbrains.com/toolbox-app
+# 2. extract and launch Toolbox:
+mkdir -p "$HOME/Applications"
+tar -xzf "$HOME"/Downloads/jetbrains-toolbox-*.tar.gz -C "$HOME/Applications"
+"$HOME"/Applications/jetbrains-toolbox-*/bin/jetbrains-toolbox
+# 3. install PyCharm
 
 # configure Pycharm Terminal (Tools > Terminal)
 # - Shell path: /bin/bash --rcfile ~/.bashrc_skip_tmux
